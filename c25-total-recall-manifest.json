@@ -1,0 +1,14 @@
+{
+  "repo": "FacePrintPay/pathos-campaign",
+  "stack": [
+    ".md(3)",
+    ".yml(3)",
+    ".html(3)",
+    ".json(1)"
+  ],
+  "what_it_does": "Module with 13 files (.md(3), .yml(3), .html(3))",
+  "file_count": 13,
+  "gh_pages_url": "https://faceprintpay.github.io/pathos-campaign/",
+  "total_recall_matches": [],
+  "synced_at": "2026-12-21T21:24:55.901245"
+}
